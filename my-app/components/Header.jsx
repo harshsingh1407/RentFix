@@ -215,7 +215,7 @@ export default function Header() {
   return (
     <header className="fixed top-0 left-0 right-0 bg-white/90 backdrop-blur-md border-b border-slate-200/80 z-50 transition-all duration-300 shadow-sm">
       <div className="max-w-7xl mx-auto flex justify-between items-center px-4 sm:px-6 lg:px-8 py-3.5">
-        
+
         {/* Brand Logo */}
         <Link href="/" className="flex items-center gap-2 text-2xl font-black tracking-tight text-slate-900 group">
           <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-indigo-600 via-indigo-500 to-violet-600 flex items-center justify-center shadow-md shadow-indigo-500/30 group-hover:scale-105 transition-transform duration-300">
@@ -253,7 +253,7 @@ export default function Header() {
                 {/* Dropdown Panel */}
                 {notifOpen && (
                   <div className="absolute right-0 mt-3 w-80 sm:w-96 bg-white rounded-3xl border border-slate-200 shadow-2xl overflow-hidden z-50 animate-scaleUp">
-                    
+
                     {/* Panel Header */}
                     <div className="p-4 bg-slate-50 border-b border-slate-200/80 flex items-center justify-between">
                       <div className="flex items-center gap-2">
@@ -290,9 +290,8 @@ export default function Header() {
                           <div
                             key={n._id}
                             onClick={() => handleNotificationClick(n)}
-                            className={`p-4 hover:bg-slate-50 transition cursor-pointer flex items-start gap-3 ${
-                              !n.read ? "bg-indigo-50/40" : ""
-                            }`}
+                            className={`p-4 hover:bg-slate-50 transition cursor-pointer flex items-start gap-3 ${!n.read ? "bg-indigo-50/40" : ""
+                              }`}
                           >
                             <div className="w-8 h-8 rounded-xl bg-indigo-100/80 border border-indigo-200 flex items-center justify-center flex-shrink-0 mt-0.5">
                               {getNotifIcon(n.type)}
