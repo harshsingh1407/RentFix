@@ -245,11 +245,10 @@ export default function TenantDashboard() {
 
           <button
             onClick={() => { setShowForm(!showForm); setForm({ title: "", description: "", category: "" }); setSelectedFiles([]); setUploadError(""); }}
-            className={`inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl font-bold text-sm transition-all duration-200 shadow-lg cursor-pointer ${
-              showForm
+            className={`inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl font-bold text-sm transition-all duration-200 shadow-lg cursor-pointer ${showForm
                 ? "bg-slate-800 hover:bg-slate-900 text-white shadow-slate-900/20"
                 : "bg-gradient-to-r from-indigo-600 via-indigo-500 to-violet-600 hover:from-indigo-700 hover:to-violet-700 text-white shadow-indigo-600/30 transform hover:-translate-y-0.5"
-            }`}
+              }`}
           >
             {showForm ? <><X className="w-4 h-4" /><span>Close Form</span></> : <><PlusCircle className="w-4 h-4" /><span>New Complaint</span></>}
           </button>
@@ -337,11 +336,10 @@ export default function TenantDashboard() {
                       key={cat}
                       type="button"
                       onClick={() => setForm({ ...form, category: cat })}
-                      className={`text-xs px-2.5 py-1 rounded-lg border font-semibold transition-all cursor-pointer ${
-                        form.category === cat
+                      className={`text-xs px-2.5 py-1 rounded-lg border font-semibold transition-all cursor-pointer ${form.category === cat
                           ? "bg-indigo-600 text-white border-indigo-600"
                           : "bg-slate-100 text-slate-600 border-slate-200 hover:bg-slate-200"
-                      }`}
+                        }`}
                     >
                       {cat}
                     </button>
@@ -445,11 +443,10 @@ export default function TenantDashboard() {
               <button
                 key={tab.id}
                 onClick={() => setFilterStatus(tab.id)}
-                className={`px-3.5 py-2 rounded-lg text-xs font-bold transition-all cursor-pointer ${
-                  filterStatus === tab.id
+                className={`px-3.5 py-2 rounded-lg text-xs font-bold transition-all cursor-pointer ${filterStatus === tab.id
                     ? "bg-white text-indigo-600 shadow-sm border border-slate-200/80"
                     : "text-slate-600 hover:text-slate-900"
-                }`}
+                  }`}
               >
                 {tab.label}
               </button>

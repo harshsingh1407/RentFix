@@ -147,7 +147,7 @@ export default function LandlordDashboard() {
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 py-8 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto space-y-8">
-        
+
         {/* Header Title Section */}
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 pb-6 border-b border-slate-200/80">
           <div>
@@ -209,7 +209,7 @@ export default function LandlordDashboard() {
 
         {/* Filter and Search Bar */}
         <div className="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200/90 shadow-sm flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
-          
+
           {/* Status Tabs */}
           <div className="flex flex-wrap items-center gap-1.5 p-1 bg-slate-100/80 rounded-xl border border-slate-200">
             {[
@@ -221,11 +221,10 @@ export default function LandlordDashboard() {
               <button
                 key={tab.id}
                 onClick={() => setFilterStatus(tab.id)}
-                className={`px-3.5 py-2 rounded-lg text-xs font-bold transition-all cursor-pointer ${
-                  filterStatus === tab.id
+                className={`px-3.5 py-2 rounded-lg text-xs font-bold transition-all cursor-pointer ${filterStatus === tab.id
                     ? "bg-white text-indigo-600 shadow-sm border border-slate-200/80"
                     : "text-slate-600 hover:text-slate-900"
-                }`}
+                  }`}
               >
                 {tab.label}
               </button>
@@ -319,7 +318,7 @@ export default function LandlordDashboard() {
 
                   {/* Bottom Footer Row: Tenant Details & Status Actions */}
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-4 border-t border-slate-100">
-                    
+
                     {/* Tenant Info Badge */}
                     <div className="flex items-center gap-3">
                       <div className="w-9 h-9 rounded-full bg-indigo-100 border border-indigo-200 flex items-center justify-center text-indigo-700 font-bold text-xs">
@@ -335,7 +334,7 @@ export default function LandlordDashboard() {
 
                     {/* Action Control Buttons */}
                     <div className="flex items-center gap-2 w-full sm:w-auto">
-                      
+
                       {c.status !== "in-progress" && !isResolved && (
                         <button
                           onClick={() => changeStatus(c._id, "in-progress")}

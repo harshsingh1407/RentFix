@@ -2,8 +2,45 @@ import "./globals.css";
 import Header from "../components/Header";
 
 export const metadata = {
-  title: "RentFix - Tenant and Landlord Issue Management",
-  description: "Manage rental issues between tenants and landlords",
+  title: "RentFix - Smart Tenant & Landlord Management System",
+
+  description:
+    "RentFix is a smart property management platform that helps tenants submit maintenance complaints and landlords manage properties, track requests, and resolve issues efficiently.",
+
+  keywords: [
+    "RentFix",
+    "Rent Fix",
+    "Property Management System",
+    "Tenant Management",
+    "Landlord Management",
+    "Maintenance Management",
+    "Rental Property Management",
+    "Harsh Praveen Singh"
+  ],
+
+  authors: [{ name: "Harsh Praveen Singh" }],
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  openGraph: {
+    title: "RentFix - Smart Property Management System",
+    description:
+      "Simplify property management, tenant complaints, and maintenance tracking with RentFix.",
+    type: "website",
+    url: "https://rent-fix.vercel.app/",
+    siteName: "RentFix",
+  },
+
+  alternates: {
+    canonical: "https://rent-fix.vercel.app/",
+  },
+
+  verification: {
+    google: "K5crWClXvI_hkNmDSf5FBbKV170SkmCo72IfZyrIqqc",
+  },
 };
 
 export default function RootLayout({ children }) {
